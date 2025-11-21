@@ -1,0 +1,66 @@
+html, body {margin: 0; height: 100%; overflow: hidden}
+
+body {
+	font-family: "Ubuntu", sans-serif;
+}
+
+.floaty {
+	position: absolute;
+	width: 50vw;
+	filter: blur(0.2em);
+	box-shadow: 0.5em 0.5em 1em #00000088;
+}
+
+#img1 {
+	left: -10vw;
+	top: -10vh;
+	z-index: -6;
+}
+
+#img2 {
+	right: -10vw;
+	bottom: -10vh;
+	z-index: -5;
+}
+
+#img3 {
+	right: -20vw;
+	top: -10vh;
+	z-index: -4;
+}
+
+#img4 {
+	left: -15vw;
+	bottom: -5vh;
+	z-index: -3;
+}
+
+#img5 {
+	left: 20vw;
+	bottom: -5vh;
+	z-index: -1;
+}
+
+#img6 {
+	left: 30vw;
+	top: -10vh;
+	z-index: -2;
+}
+
+.allover {
+	text-align: center;
+	margin-top: 30vh;
+	padding: 1em;
+	left: 0;
+	top: 0;
+	backdrop-filter: brightness(25%) blur(0.5em);
+	color: white;
+}
+
+.allover > h1 {
+	font-size: 48pt;
+}
+
+.allover > p {
+	font-size: 18pt;
+}
